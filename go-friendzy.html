@@ -28,8 +28,27 @@
     (function () {
       // Flip to true the day Apple approves Friendzy for iPhone.
       var iosLive = false;
+      // Provider token from App Store Connect > Apps > Friendzy > Analytics > Acquisition > "Generate a Campaign Link".
+      // Leave empty until then: Apple only counts ct= campaigns when pt= is present.
+      var appStoreProviderToken = "";
       var appStoreUrl = "https://apps.apple.com/app/id6782549607";
       var playStoreUrl = "https://play.google.com/store/apps/details?id=com.nullclub.friendzy";
+
+      // Install tracking: each profile/link uses ?s=<source>[&c=<campaign>], e.g. go-friendzy.html?s=tiktok.
+      // App Store Connect shows installs per campaign; Play Console shows them per utm_source/utm_campaign.
+      var params = new URLSearchParams(window.location.search);
+      var clean = function (v) { return (v || "").toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 40); };
+      var source = clean(params.get("s"));
+      var campaign = clean(params.get("c")) || "bio";
+      if (source) {
+        playStoreUrl += "&referrer=" + encodeURIComponent("utm_source=" + source + "&utm_medium=social&utm_campaign=" + campaign);
+        if (appStoreProviderToken) {
+          appStoreUrl = "https://apps.apple.com/app/apple-store/id6782549607?pt=" + appStoreProviderToken +
+            "&ct=" + encodeURIComponent(source + "-" + campaign) + "&mt=8";
+        }
+        document.getElementById("appstore").href = appStoreUrl;
+        document.getElementById("playstore").href = playStoreUrl;
+      }
       var ua = navigator.userAgent || navigator.vendor || "";
       var isAndroid = /Android/i.test(ua);
       var isiOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
