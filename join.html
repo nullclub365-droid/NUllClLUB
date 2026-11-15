@@ -28,7 +28,7 @@
         <a href="https://play.google.com/store/apps/details?id=com.nullclub.friendzy" id="playstore" class="cta cta-ghost" target="_blank" rel="noopener noreferrer">Google Play</a>
       </div>
       <ol class="steps">
-        <li>No app yet? Get Friendzy from the App Store or Google Play (free).</li>
+        <li id="getapp">No app yet? Get Friendzy from the App Store or Google Play (free).</li>
         <li>Come back here and tap <strong>Open in Friendzy</strong> — or open the app, tap <strong>Join</strong> and type the code.</li>
       </ol>
     </div>
@@ -39,6 +39,19 @@
       var raw = (new URLSearchParams(window.location.search).get("code") || "").toUpperCase();
       var code = /^[BCDFGHJKLMNPQRSTVWXZ]{4}$/.test(raw) ? raw : "";
       var open = document.getElementById("open");
+      // Flip to true the day Apple approves Friendzy for iPhone (same flag as go-friendzy.html).
+      var iosLive = false;
+      // Play Console reports these installs under utm_source=room_invite.
+      // The room code rides along (room=KZBT) so the Android app can join it right after the first launch.
+      document.getElementById("playstore").href += "&referrer=" + encodeURIComponent("utm_source=room_invite&utm_medium=app&utm_campaign=invite" + (code ? "&room=" + code : ""));
+      if (!iosLive) {
+        var appstore = document.getElementById("appstore");
+        appstore.textContent = "iPhone: coming soon";
+        appstore.removeAttribute("href");
+        appstore.setAttribute("aria-disabled", "true");
+        appstore.style.opacity = "0.5";
+        document.getElementById("getapp").textContent = "No app yet? Get Friendzy from Google Play (free). iPhone is coming very soon.";
+      }
       // Show the visitor's own store first (both stay visible for anyone else).
       var ua = navigator.userAgent || "";
       if (/Android/i.test(ua)) {
