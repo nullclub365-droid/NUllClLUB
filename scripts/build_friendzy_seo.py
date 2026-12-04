@@ -288,6 +288,8 @@ def build_lists(en_src, es_src, sitemap):
             games_hub = "friendzy/games/index.html" if lang == "en" else "friendzy/es/juegos/index.html"
             rel = "".join(f'        <li><a href="{up}{prefix}{s}.html">{E(n)}</a></li>\n' for n, s in others)
             rel += f'        <li><a href="{up}{games_hub}">{E(T[lang]["back_games"])}</a></li>\n'
+            if lang == "en" and os.path.exists(os.path.join(SITE, "friendzy/christmas-party-games.html")):  # hand-written page
+                rel += f'        <li><a href="{up}friendzy/christmas-party-games.html">Christmas party games</a></li>\n'
             body = f"""      <p class="app-intro">{E(c["intro"])}</p>
       <h2>{E(T[lang]["how"])}</h2>
       <ol>
