@@ -330,9 +330,9 @@ def build_games(en_src, es_src, sitemap):
                 facts.append("🚗 " + t["car"])
             same = [j for j, h in enumerate(games) if h["category"] == g["category"] and j != i][:6]
             rel = "".join(f'        <li><a href="{slugs[lang][j]}.html">{E(games[j]["title"])}</a></li>\n' for j in same)
-            more = ("Friendzy has the rules for all 44 of these games, plus 14 party games played on the phone: Truth or Dare, Mafia, trivia, and room games where everyone plays on their own phone."
+            more = ("Friendzy has the rules for all 44 of these games, plus 24 games on the phone: Truth or Dare, Mafia, trivia, board games, and room games where everyone plays on their own phone."
                     if lang == "en" else
-                    "Friendzy tiene las reglas de estos 44 juegos y 14 juegos de fiesta en el móvil: Verdad o reto, Mafia, trivia y juegos en sala donde cada uno juega desde su teléfono.")
+                    "Friendzy tiene las reglas de estos 44 juegos y 24 juegos en el móvil: Verdad o reto, Mafia, trivia, juegos de mesa y juegos en sala donde cada uno juega desde su teléfono.")
             body = f"""      <p class="app-intro"><strong>{E(g["tagline"])}</strong> {E(g["description"])}</p>
       <div class="facts">{"".join(f"<span>{E(x)}</span>" for x in facts)}</div>
       <h2>{E(t["how"])}</h2>
@@ -379,7 +379,7 @@ def build_games(en_src, es_src, sitemap):
         lists_prefix = "../" if lang == "en" else "../"
         list_links = "".join(f'        <li><a href="{lists_prefix}{en_ if lang == "en" else es_}.html">{E(LIST_NAMES[k][0 if lang == "en" else 1])}</a></li>\n' for k, _, _, en_, es_ in LISTS)
         body = f"""      <p class="app-intro">{E(intro)}</p>
-{groups}{cta(lang, "Friendzy keeps all 44 rule cards in your pocket, plus 14 party games on the phone." if lang == "en" else "Friendzy lleva las 44 reglas en tu bolsillo, y además 14 juegos de fiesta en el móvil.")}
+{groups}{cta(lang, "Friendzy keeps all 44 rule cards in your pocket, plus 24 party and board games on the phone." if lang == "en" else "Friendzy lleva las 44 reglas en tu bolsillo, y además 24 juegos de fiesta y de mesa en el móvil.")}
       <h2>{E(t["lists"])}</h2>
       <ul class="links-grid">
 {list_links}      </ul>"""

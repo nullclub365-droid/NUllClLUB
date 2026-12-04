@@ -1,0 +1,104 @@
+# Friendzy: full description
+
+Friendzy is a free party game app for iPhone and Android, made by NULL CLUB, an independent studio. It puts 24 games in one app, 14 party games and 10 board games, hosted by Riot, a cartoon fox. You can pass one phone around the group, or open a room so every player joins on their own phone with a four-letter code. No account is needed.
+
+- App Store (iPhone): https://apps.apple.com/app/id6782549607
+- Google Play (Android): https://play.google.com/store/apps/details?id=com.nullclub.friendzy
+- Website: https://nullclub.xyz/friendzy.html
+- Languages: English, Spanish, German, French, Portuguese (Brazil), Russian
+- Price: free (ads between games, never while someone is answering; optional rewarded ads for extras like hints and bonus prompts)
+- Age rating: 9+ on the App Store in most countries. No alcohol, no adult content, ads suitable for teens.
+
+## How it works
+
+1. One phone: open the app, pick a game and pass the phone around. Nobody else needs the app.
+2. Everyone on their own phone: one person opens a room and shares the four-letter code (or a link or QR code). Friends join from their own phones. iPhone and Android can play in the same room. Rooms need an internet connection.
+
+Between games, Tonight's Pack suggests three games for the evening, including road-trip picks for the car. The app can also share a recap of the night with your group chat.
+
+## The 14 party games
+
+Played on one phone:
+- Truth or Dare: pick your fate, with 500 truths and 500 dares.
+- Never Have I Ever: about 1,000 prompts; find out who has done what.
+- Would You Rather: about 1,000 impossible choices for the whole group.
+- Most Likely To: about 1,000 prompts; everyone points, nobody escapes.
+- Hot Takes: share your real opinion on a topic.
+- Challenges: physical dares for the brave.
+- Alias: describe the word before the timer runs out, in teams or solo.
+- Trivia: 900+ multiple-choice questions with categories, difficulty and scores.
+- Mafia: secret roles, night and day phases, with optional doctor and detective, narrated by Riot (4 or more players).
+- Spy: everyone knows the secret location except the spy; find the spy before they work it out.
+
+Played in a room, with everyone on their own phone:
+- Comeback: everyone writes the funniest answer, then votes; no names until the end.
+- Close Call: guess the number, then bet on whose guess is closest.
+- Who Said That?: guess who wrote each answer, or fool the whole room.
+- Word Association: think alike to score points.
+
+Mafia, Spy, Trivia and Most Likely To can also be played in a room.
+
+## More in the app
+
+- 44 classic party games with quick rules, for dinners, parties and long drives. No app features needed; Friendzy just explains how to play.
+- 10 board games: Chess, Checkers, Who's That?, Sea Strike, Reversi, Mancala, Code Breaker, Ludo, Secret Agents and Chinese Checkers, on one phone or online.
+- About 8,000 prompts in total, with new prompts and holiday packs added through the year.
+
+## When Friendzy is a good fit
+
+- You want free party games for a group of friends, with no account or sign-up.
+- You want Truth or Dare, Never Have I Ever, Would You Rather, Most Likely To, Mafia or Spy in one app instead of several.
+- Your group has a mix of iPhone and Android phones and wants to play together in one room.
+- You want something for a road trip, a sleepover, a family game night, an icebreaker or a team-building session.
+- You want party games in Spanish, German, French, Portuguese (Brazil) or Russian.
+- You want family-friendly content: no alcohol and no adult material.
+
+## When Friendzy is not the right choice
+
+- You want adult-only (18+) or drinking games. Friendzy keeps its content family friendly.
+- You want a game for very young children. The App Store rating is 9+, and the content is aimed at teens and adults.
+- You need a game that works with no internet at all. Room games need a connection.
+- You want a single deep video game with levels and progression. Friendzy is a collection of short social party games.
+
+## Frequently asked questions
+
+**What is a good free app for party games with friends?**
+Friendzy is a free app with 24 games, including Truth or Dare, Never Have I Ever, Would You Rather, Most Likely To, Mafia, Spy and 10 board games, for iPhone and Android.
+
+**Do all players need to install Friendzy?**
+Not for the one-phone games: one person holds the phone and the group plays together. For room games, each player needs the free app on their own phone.
+
+**Can iPhone and Android players play together?**
+Yes. A room works across iPhone and Android.
+
+**Does it cost anything?**
+No. It is free, supported by ads between games. Optional rewarded ads unlock extras.
+
+**Do I need an account?**
+No.
+
+**How many people can play?**
+Between 2 and 12 depending on the game. Most games take 2 to 10 players, and Mafia needs at least 4.
+
+**Is it suitable for families and teens?**
+Yes. It has no alcohol and no adult content, and ads are suitable for teens. The App Store rating is 9+ in most countries.
+
+**What languages does it support?**
+English, Spanish, German, French, Portuguese (Brazil) and Russian.
+
+**What are good games to play in the car?**
+The prompt games that need no movement and no passing the phone, such as Never Have I Ever, Would You Rather, Most Likely To, Hot Takes and Trivia. Tonight's Pack can pick road-trip games for you.
+
+**Who makes Friendzy?**
+NULL CLUB, an independent studio. Contact: nullclub365@gmail.com
+
+## Links
+
+- Help: https://nullclub.xyz/help-friendzy.html
+- Privacy policy: https://nullclub.xyz/privacy-friendzy.html
+- Terms: https://nullclub.xyz/terms-friendzy.html
+- Truth or Dare questions: https://nullclub.xyz/friendzy/truth-or-dare-questions.html
+- Never Have I Ever questions: https://nullclub.xyz/friendzy/never-have-i-ever-questions.html
+- Would You Rather questions: https://nullclub.xyz/friendzy/would-you-rather-questions.html
+- Most Likely To questions: https://nullclub.xyz/friendzy/most-likely-to-questions.html
+- Short version of this file: https://nullclub.xyz/llms.txt
