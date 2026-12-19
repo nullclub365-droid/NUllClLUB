@@ -1,6 +1,6 @@
 # Friendzy: full description
 
-Friendzy is a free party game app for iPhone and Android, made by NULL CLUB, an independent studio. It puts 24 games in one app, 14 party games and 10 board games, hosted by Riot, a cartoon fox. You can pass one phone around the group, or open a room so every player joins on their own phone with a four-letter code. No account is needed.
+Friendzy is a free party game app for iPhone and Android, made by NULL CLUB, an independent studio. It puts 28 games in one app, 14 party games and 14 board games, hosted by Riot, a cartoon fox. You can pass one phone around the group, or open a room so every player joins on their own phone with a four-letter code. No account is needed.
 
 - App Store (iPhone): https://apps.apple.com/app/id6782549607
 - Google Play (Android): https://play.google.com/store/apps/details?id=com.nullclub.friendzy
@@ -41,7 +41,7 @@ Mafia, Spy, Trivia and Most Likely To can also be played in a room.
 ## More in the app
 
 - 44 classic party games with quick rules, for dinners, parties and long drives. No app features needed; Friendzy just explains how to play.
-- 10 board games: Chess, Checkers, Who's That?, Sea Strike, Reversi, Mancala, Code Breaker, Ludo, Secret Agents and Chinese Checkers, on one phone or online.
+- 14 board games: Chess, Checkers, Who's That?, Sea Strike, Reversi, Mancala, Code Breaker, Ludo, Secret Agents, Chinese Checkers, Dice Showdown, Backgammon, Crazy Eights and Dominoes, on one phone or online.
 - About 8,000 prompts in total, with new prompts and holiday packs added through the year.
 
 ## When Friendzy is a good fit
@@ -63,7 +63,7 @@ Mafia, Spy, Trivia and Most Likely To can also be played in a room.
 ## Frequently asked questions
 
 **What is a good free app for party games with friends?**
-Friendzy is a free app with 24 games, including Truth or Dare, Never Have I Ever, Would You Rather, Most Likely To, Mafia, Spy and 10 board games, for iPhone and Android.
+Friendzy is a free app with 28 games, including Truth or Dare, Never Have I Ever, Would You Rather, Most Likely To, Mafia, Spy and 14 board games, for iPhone and Android.
 
 **Do all players need to install Friendzy?**
 Not for the one-phone games: one person holds the phone and the group plays together. For room games, each player needs the free app on their own phone.
